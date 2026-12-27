@@ -358,17 +358,12 @@ export const expCards = [
     company_name: "Quinn",
     date: "September 2025 - Present",
     responsibilities: [
-      "Co-led 0-to-1 development of a GenAI catalogue image product, translating customer discovery insights into a revenue-generating product line while reducing customer cost per image by ~90%.",
-
-      "Conducted customer interviews and product usage analysis to identify workflow bottlenecks, define product requirements, and prioritize high-impact features.",
-
-      "Designed a human-in-the-loop quality assurance system with feedback mechanisms, achieving 87% first-pass acceptance while balancing output quality, generation speed, and reviewer effort.",
-
-      "Partnered with engineering to build an automated generation pipeline using Seedream and Gemini, scaling output 20x (50 to 1,000+ images/day) and reducing turnaround time from days to minutes.",
-
-      "Introduced AI-powered quality validation controls, reducing manual review effort by 60%, measured through before-and-after operational data.",
-
-      "Drove root-cause analysis and engineering prioritization, reducing recurring production incidents by 30% and contributing to the delivery of 8 customer-facing features."
+      "Co-led 0-to-1 development of the GenAI catalogue image product, turning customer discovery into a revenue-generating product line used by 30+ fashion brands and 500+ customers, while coordinating a 10-person cross-functional team of developers and QA.",
+      "Moved image generation from single images to pose-based batches (front, side, back, full body) with randomised poses, improving throughput by 40% and output variety.",
+      "Replaced physical studio shoots with an automated multi-model GenAI pipeline (Seedream and Gemini) and a lightweight human QA layer, cutting customer cost per image by ~90%, scaling output 20x (50 to 1,000+ images/day) and reducing turnaround from days to minutes.",
+      "Designed a human-in-the-loop quality system reaching 87% first-pass acceptance, and added AI-powered validation controls that cut manual review effort by 60%, measured with before-and-after operational data.",
+      "Ran customer interviews and usage analysis to find workflow bottlenecks, then used the findings to define requirements and prioritize features.",
+      "Led root-cause analysis and engineering prioritization, reducing recurring production incidents by 30%, and contributed to 8 customer-facing features.",
     ],
   },
 
@@ -377,15 +372,15 @@ export const expCards = [
       "Adrian brought creativity and technical expertise to the team, significantly improving our frontend performance. His work has been invaluable in delivering faster experiences.",
     imgPath: "/experience/exp1.jpeg",
     logoPath: "/experience/exp1.jpeg",
-    title: "Full Stack Web Development Intern",
+    title: "Product Management Intern",
     company_name: "Rd Infro Technology",
-    date: "December 2024 - April 2025",
+    date: "January 2025 - June 2025",
     responsibilities: [
-      "Engineered and deployed full-stack web apps using the MERN stack , delivering a seamless experience through responsive UIs, mobile-first design, and cross-browser compatibility",
-      "Built RESTful APIs with Express.js and Node.js, reducing latency by 20%, and implemented secure JWT-based authentication with role   -based access control.",
-      "Implemented real-time chat and notifications using Socket.IO, enhancing user interaction and app responsiveness across the platform, while demonstrating strong communication and collaboration in team environments.",
-      "Integrated MongoDB with Mongoose for optimized data modeling, enabling efficient querying and aggregation in large-scale collections.",
-      "Collaborated in Agile sprints using Git and GitHub for version control, improving deployment cycles with CI/CD practices and code reviews.",
+      "Analyzed 500+ sessions on B2B dashboard, found 42% drop-off at data import, and defined 12 RICE-prioritized requirements.",
+      "Designed & evaluated 3 onboarding A/B tests, increasing Day-7 activation by 18% & cutting setup from 14 to 6 minutes.",
+      "Built SQL cohort dashboards tracking user retention across 4 enterprise segments, surfacing 2 churn triggers before Q2 renewals.",
+      "Partnered with engineering and design to ship self-serve CSV validation templates, reducing support tickets on failed imports by 28%.",
+      "Conducted 15+ customer discovery calls with ops leads to scope bulk-upload workflows and aligned specs with quarterly OKRs.",
     ],
   },
   {
@@ -394,14 +389,14 @@ export const expCards = [
     imgPath: "/experience/exp2.jpeg",
     company_name: "Next24Tech",
     logoPath: "/experience/exp2.jpeg",
-    title: "Backend Developer Intern",
-    date: "June 2020 - December 2023",
+    title: "Product Intern",
+    date: "September 2024 - December 2024",
     responsibilities: [
-      "Designed scalable backend logic using Node.js and Express, integrating third-party APIs and ensuring efficient data handling across services.",
-      "Developed and documented modular microservices architecture, enabling independent deployment and better maintainability.",
-      "Improved MongoDB performance by restructuring data models and leveraging advanced indexing and aggregation techniques.",
-      "Secured backend systems with JWT-based authentication, bcrypt hashing, and layered permission checks for sensitive operations.",
-      "Developed modular backend components using Express middleware and controller-service architecture, improving code reusability and simplifying future feature integration.",
+      "Benchmarked 8+ automation tools & 10+ feature ideas, found webhook alert gap, and shaped adopted integration roadmap.",
+      "Validated 5+ reporting releases (40+ acceptance criteria, 25+ Jira defects), helping cut post-release tickets by 30%.",
+      "Authored PRDs and API payload specs for CRM sync webhooks, cutting QA handoff rework across 3 sprint cycles.",
+      "Ran usability walkthroughs with 10+ SMB users to simplify report scheduling filters, lifting weekly export adoption by 22%.",
+      "Triaged incoming feature requests in Jira using MoSCoW prioritization, clearing 35+ backlog items ahead of v2.4 launch.",
     ],
   },
 
